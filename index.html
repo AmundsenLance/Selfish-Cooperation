@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selfish Cooperation, by Lance Amundsen: an exploration of Productive Value, Productive Power, exchange, cooperation, institutions, and governed AI agents.">
+  <meta name="theme-color" content="#0a2434">
+  <title>Selfish Cooperation | Lance Amundsen</title>
+  <style>
+    :root { color-scheme: light; --ink:#172b39; --muted:#536777; --dark:#0a2434; --teal:#168e94; --mint:#dcefeb; --line:#dce5e8; --paper:#fff; --soft:#f5f8f9; }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--soft);line-height:1.65}
+    a{color:#087b85;text-underline-offset:3px}
+    a:focus-visible{outline:3px solid #6bd4c0;outline-offset:4px;border-radius:4px}
+    .wrap{width:min(1050px,calc(100% - 44px));margin:auto}
+    .site-header{background:#fff;border-bottom:1px solid var(--line)}
+    .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:14px 0}
+    .identity{display:flex;flex-direction:column;line-height:1.3;text-decoration:none;color:var(--dark)}
+    .identity strong{font-size:1.08rem;letter-spacing:-.02em}.identity small{font-size:.8rem;color:var(--muted);margin-top:4px}
+    .site-logo{width:76px;height:76px;object-fit:contain;flex-shrink:0}
+    .hero{background:linear-gradient(123deg,#092b3a 0%,#0d3b4c 62%,#17666d 100%);color:white}
+    .hero .wrap{padding:78px 0 70px}
+    .eyebrow{color:#a8e4d4;text-transform:uppercase;font-size:.78rem;font-weight:700;letter-spacing:.16em;margin:0 0 17px}
+    h1{font-size:clamp(2.65rem,6vw,4.7rem);line-height:1.08;letter-spacing:-.045em;margin:0 0 20px}
+    .deck{font-size:clamp(1.15rem,2.2vw,1.48rem);max-width:770px;line-height:1.5;color:#d5ebe9;margin:0 0 26px}
+    .byline{margin:0 0 30px;color:#c1d7dc;font-size:.97rem}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;align-items:center}
+    .button{display:inline-block;padding:13px 20px;border-radius:7px;background:#8fe0c1;color:#062c35;font-weight:750;text-decoration:none;box-shadow:0 4px 15px #041d2940}
+    .button:hover{background:#b2f1d8}
+    .button.alt{background:transparent;color:#e1f7f2;border:1px solid #8db8b7;box-shadow:none}
+    .button.alt:hover{background:#ffffff16}
+    .file-note{font-size:.82rem;color:#d5e7e5;margin-top:15px}
+    main{background:var(--paper)}
+    .section{padding:59px 0;border-bottom:1px solid var(--line)}
+    h2{font-size:clamp(1.58rem,3vw,2.12rem);line-height:1.2;letter-spacing:-.025em;color:var(--dark);margin:0 0 19px}
+    p{margin:0 0 16px;max-width:850px}
+    .concepts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+    .concept{padding:25px 26px;background:#f3faf9;border:1px solid #d3e8e3;border-top:4px solid #289d9b;border-radius:8px}
+    .concept h3{margin:0 0 10px;color:#0c505a;font-size:1.12rem}.concept p{margin:0;color:#344d59}
+    .section-intro{max-width:850px;color:#445a67}
+    .chapters{display:grid;grid-template-columns:1fr 1fr;column-gap:31px;row-gap:0;margin-top:25px}
+    .chapter{border-top:1px solid var(--line);padding:18px 0 19px;break-inside:avoid}
+    .chapter h3{margin:0 0 7px;font-size:1rem;line-height:1.4;color:#153d4c}
+    .chapter .num{color:#068a8d;font-weight:800;display:inline-block;min-width:33px;font-variant-numeric:tabular-nums}
+    .chapter p{margin:0;color:#526470;font-size:.92rem;line-height:1.55}
+    .end-note{background:#e7f5f2;border-radius:10px;padding:28px 30px;margin:0}
+    .end-note h2{font-size:1.45rem;margin-bottom:12px}
+    footer{background:var(--dark);color:#c4d5dc;padding:30px 0;font-size:.85rem}
+    footer p{margin:0 0 5px} footer a{color:#a4e0d7}
+    @media(max-width:720px){.hero .wrap{padding:56px 0 54px}.concepts,.chapters{grid-template-columns:1fr}.site-logo{width:62px;height:62px}.section{padding:42px 0}.chapter{padding:15px 0}.wrap{width:min(1050px,calc(100% - 34px))}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="identity" href="#top" aria-label="Selfish Cooperation home"><strong>SELFISH COOPERATION</strong><small>Productive Value · Productive Power</small></a>
+      <img class="site-logo" src="pv-pp-logo.png" width="76" height="76" alt="PV-PP circular exchange logo">
+    </div>
+  </header>
+
+  <section class="hero" id="top" aria-labelledby="book-title">
+    <div class="wrap">
+      <p class="eyebrow">A book about value, capacity, and cooperation</p>
+      <h1 id="book-title">Selfish<br>Cooperation</h1>
+      <p class="deck">What we exchange matters. What those exchanges leave us capable of doing matters just as much.</p>
+      <p class="byline">By Lance Amundsen &nbsp;·&nbsp; Productive Value–Productive Power (PV-PP) framework</p>
+      <div class="actions">
+        <a class="button" href="Selfish_Cooperation_Book_v2.3_R59_Readable_Edition.pdf" download>Download the book (PDF)</a>
+        <a class="button alt" href="Selfish_Cooperation_Book_v2.3_R59_Readable_Edition.pdf" target="_blank" rel="noopener">Read the book online ↗</a>
+        <a class="button alt" href="#chapters">Explore the chapters ↓</a>
+      </div>
+      <p class="file-note">Complete readable edition · Version 2.3, revision R59 · Free access</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" aria-labelledby="about-heading">
+      <div class="wrap">
+        <h2 id="about-heading">About the book</h2>
+        <p><em>Selfish Cooperation</em> examines human behavior through the exchanges that connect individuals, families, organizations, markets, and societies. People trade far more than money and goods: they also exchange labor, information, care, trust, protection, knowledge, and opportunity. These interactions can build capabilities, transfer them to others, or deplete them—even when they appear beneficial in the moment.</p>
+        <p>The book develops the Productive Value–Productive Power (PV-PP) framework to study those consequences. It moves from ordinary exchanges and individual psychology to cooperation, technology, families, institutions, conflict, and public authority. Its later chapters explore how the same questions apply when software agents act on behalf of people and organizations.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="theory-heading">
+      <div class="wrap">
+        <h2 id="theory-heading">The central ideas: Productive Value and Productive Power</h2>
+        <p>The distinction at the heart of PV-PP is between <strong>the value an interaction produces now</strong> and <strong>the capacity that remains to produce value afterward</strong>. A profitable, efficient, or otherwise appealing action may still undermine future productive capability; conversely, investment, education, care, or restoration may strengthen that capability without an immediate equivalent return.</p>
+        <div class="concepts">
+          <div class="concept"><h3>Productive Value (PV)</h3><p>Value delivered, transferred, or realized through interaction—including goods, services, information, labor, care, and other useful contributions.</p></div>
+          <div class="concept"><h3>Productive Power (PP)</h3><p>The actual capacity, under relevant conditions, to generate, coordinate, preserve, protect, and recover the ability to produce Productive Value.</p></div>
+        </div>
+        <p style="margin-top:26px">The framework treats productive capability as multidimensional. Decisions must be evaluated against evidence, constraints, affected parties, potential harm, and the conditions needed for viable continuation—not just one immediate score.</p>
+      </div>
+    </section>
+
+    <section class="section" id="chapters" aria-labelledby="chapters-heading">
+      <div class="wrap">
+        <h2 id="chapters-heading">Inside the book</h2>
+        <p class="section-intro">Nineteen chapters trace the theory from everyday behavior to decision architecture and governed agency. Each chapter is summarized in one sentence.</p>
+        <div class="chapters">
+          <article class="chapter"><h3><span class="num">01</span> The Hidden Engine of Human Behavior</h3><p>Introduces the idea that recurring patterns in personal and social outcomes can be examined through exchanges and the capabilities they build or diminish.</p></article>
+          <article class="chapter"><h3><span class="num">02</span> What Humans Really Trade</h3><p>Looks beyond money and goods to the information, effort, relationships, and other forms of value exchanged in everyday life.</p></article>
+          <article class="chapter"><h3><span class="num">03</span> Productive Value</h3><p>Defines what is conveyed and realized in an interaction and explains why value cannot be reduced to monetary payment alone.</p></article>
+          <article class="chapter"><h3><span class="num">04</span> Productive Power</h3><p>Develops the concept of the underlying capacity that makes productive action and future exchanges possible.</p></article>
+          <article class="chapter"><h3><span class="num">05</span> Information, Inference, and Perceived Productive Power</h3><p>Explores how incomplete information, signals, and inference shape what people believe about their own and others’ capabilities.</p></article>
+          <article class="chapter"><h3><span class="num">06</span> Experience, Memory, and the Psychological Interior</h3><p>Examines how accumulated experience and memory influence the interpretation of new interactions and future choices.</p></article>
+          <article class="chapter"><h3><span class="num">07</span> Perception, Emotion, and Interaction Choice</h3><p>Connects perception and emotion to the way people assess alternatives and decide how to respond.</p></article>
+          <article class="chapter"><h3><span class="num">08</span> From Perceived Power to Viable Choice</h3><p>Presents the PV-PP decision architecture for evaluating possible actions against multiple viability dimensions and binding constraints.</p></article>
+          <article class="chapter"><h3><span class="num">09</span> Cooperation, Institutions, and Social Productive Power</h3><p>Shows how cooperation and institutions create shared capacities that no participant could sustain alone.</p></article>
+          <article class="chapter"><h3><span class="num">10</span> Technology and the Transformation of Productive Power</h3><p>Considers how technology amplifies, redistributes, substitutes for, and sometimes undermines productive capability.</p></article>
+          <article class="chapter"><h3><span class="num">11</span> Social Expansion, Contraction, Institutional Breakdown, and Recovery</h3><p>Analyzes how social and institutional capacity grows, deteriorates, and can sometimes be rebuilt.</p></article>
+          <article class="chapter"><h3><span class="num">12</span> Developmental Transfer</h3><p>Explains how childhood, education, and long-term investment pass productive capabilities between generations.</p></article>
+          <article class="chapter"><h3><span class="num">13</span> Family, Care, Dependency, and Intergenerational Capacity</h3><p>Examines families and care relationships as structures that develop, pool, and transmit productive capacity.</p></article>
+          <article class="chapter"><h3><span class="num">14</span> Trust, Obligation, Status, and Social Position</h3><p>Explores how relationships, reputation, obligations, and social standing influence access to productive opportunities.</p></article>
+          <article class="chapter"><h3><span class="num">15</span> Conflict, Coercion, Theft, and Unwilling Interaction</h3><p>Distinguishes cooperative exchanges from harmful, forced, and extractive interactions and considers their effects on productive capacity.</p></article>
+          <article class="chapter"><h3><span class="num">16</span> Markets, Money, Insurance, and Distorted Exchange</h3><p>Examines markets and financial institutions as coordination systems shaped by incentives, information, risk, and power.</p></article>
+          <article class="chapter"><h3><span class="num">17</span> States, Public Institutions, and Collective Authority</h3><p>Addresses how public authority and institutions set and enforce the rules that enable—or constrain—collective productive activity.</p></article>
+          <article class="chapter"><h3><span class="num">18</span> Agents, Delegation, and Governed Action</h3><p>Applies PV-PP reasoning to delegated decisions and software agents, including authority, consequences, and continuing governance.</p></article>
+          <article class="chapter"><h3><span class="num">19</span> Productive Value, Productive Power, and Viable Cooperation</h3><p>Draws together the book’s account of exchange, capacity, and the conditions needed for sustainable cooperation.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="read-heading">
+      <div class="wrap">
+        <div class="end-note">
+          <h2 id="read-heading">Read the complete book</h2>
+          <p>The full readable edition is available as a PDF in this repository. You can read it in your browser, download it, or print a personal reading copy.</p>
+          <a class="button" href="Selfish_Cooperation_Book_v2.3_R59_Readable_Edition.pdf" download>Download <em>Selfish Cooperation</em></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><p>© 2026 Lance Amundsen. Copyright retained; see the repository’s license or rights notice for reuse permissions.</p><p><em>Selfish Cooperation</em> · Productive Value–Productive Power (PV-PP) framework</p></div></footer>
+</body>
+</html>
