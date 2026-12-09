@@ -13,7 +13,6 @@
   "https://bzrcdn.openai.com/sdk/oaiq.min.js");
 oaiq("init",{pixelId:"95xxHxPLqzko3C9W1NK4WA",debug:true});
 </script>
-  <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"95xxHxPLqzko3C9W1NK4WA",debug:true});</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Buy Selfish Cooperation by Lance Amundsen on Amazon. The book introduces the Productive Value–Productive Power (PV-PP) framework and explores exchange, human capability, viable cooperation, institutions, and governed agents.">
@@ -163,5 +162,16 @@ oaiq("init",{pixelId:"95xxHxPLqzko3C9W1NK4WA",debug:true});
   </main>
 
   <footer><div class="wrap"><p>© 2026 Lance Amundsen. All rights reserved. See the rights notice in the book for reuse permissions.</p><p><em>Selfish Cooperation</em> · the Productive Value–Productive Power (PV-PP) framework</p></div></footer>
+  <script>
+  document.addEventListener("click", function(event) {
+    const link = event.target.closest("a");
+
+    if (link && link.hostname === "www.amazon.com") {
+      oaiq("measure", "page_viewed", {
+        type: "contents"
+      });
+    }
+  });
+  </script>
 </body>
 </html>
